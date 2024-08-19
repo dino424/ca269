@@ -1,0 +1,51 @@
+import java.util.Scanner;
+import java.util.Arrays;
+
+enum BookMedium {
+	PhysicalBook, EBook, AudioBook
+}
+enum BookGenre {
+	Fiction, NonFiction
+}
+
+
+class Book{
+	String title = "";
+	String author = "";
+	BookMedium medium;
+	BookGenre genre;
+	int p_year;
+	int fin_year;
+
+	private Book(String title, String author, BookGenre genre){
+		this.title = title;
+		this.author = author;
+		this.BookGenre = genre;
+	}
+	private Book(String title, String author, int p_year, BookGenre genre){
+		this.title = title;
+		this.author = author;
+		this.p_year = p_year;
+		this.BookGenre = genre;
+	}
+	private Book(String title, String author, int p_year, int fin_year, BookGenre genre, BookMedium medium){
+		this.title = title;
+		this.author = author;
+		this.p_year = p_year;
+		this.fin_year = fin_year;
+		this.BookMedium = medium
+		this.BookGenre = genre;
+	}
+
+	private String getname()
+
+	public String toString() {
+		return this.title + "by " + this.author;
+	}
+
+	public static void main(String[] args){
+
+		Book b1 = new Book("Children of Time", "Adrian Tchaikovsky");
+		System.out.println(b1);
+	}
+}
